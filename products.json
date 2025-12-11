@@ -1,0 +1,45 @@
+{
+    "Bags": [
+      { "id": "bag-1", "name": "Leather Handbag", "price": "$150", "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&h=500&fit=crop" },
+      { "id": "bag-2", "name": "Designer Tote Bag", "price": "$120", "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=500&fit=crop" },
+      { "id": "bag-3", "name": "Crossbody Bag", "price": "$90", "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&h=500&fit=crop" },
+      { "id": "bag-4", "name": "Backpack", "price": "$110", "image": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=400&h=500&fit=crop" },
+      { "id": "bag-5", "name": "Clutch Bag", "price": "$80", "image": "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?w=400&h=500&fit=crop" }
+    ],
+    "Dress": [
+      { "id": "dress-1", "name": "Elegant Evening Dress", "price": "$250", "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=500&fit=crop" },
+      { "id": "dress-2", "name": "Summer Floral Dress", "price": "$180", "image": "https://images.unsplash.com/photo-1594633313593-bab3825d0caf?w=400&h=500&fit=crop" },
+      { "id": "dress-3", "name": "Casual Maxi Dress", "price": "$120", "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=500&fit=crop" },
+      { "id": "dress-4", "name": "Party Dress", "price": "$160", "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400&h=500&fit=crop" }
+  ],
+  "Trousers": [
+      { "id": "trouser-1", "name": "Classic Chinos", "price": "$80", "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&h=500&fit=crop" },
+      { "id": "trouser-2", "name": "Cargo Pants", "price": "$85", "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=500&fit=crop" },
+      { "id": "trouser-3", "name": "Formal Trousers", "price": "$100", "image": "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=400&h=500&fit=crop" },
+      { "id": "trouser-4", "name": "Slim Fit Trousers", "price": "$95", "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=500&fit=crop" }
+    ],
+    "T-Shirt": [
+      { "id": "shirt-1", "name": "Casual T-Shirt", "price": "$40", "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop" },
+      { "id": "shirt-2", "name": "Striped Shirt", "price": "$55", "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=500&fit=crop" },
+      { "id": "shirt-3", "name": "Oversized Shirt", "price": "$65", "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&h=500&fit=crop" }
+    ],
+    "Jackets": [
+      { "id": "jacket-1", "name": "Leather Jacket", "price": "$200", "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop" },
+      { "id": "jacket-2", "name": "Denim Jacket", "price": "$120", "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=400&h=500&fit=crop" },
+      { "id": "jacket-3", "name": "Coat", "price": "$200", "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600&h=800&fit=crop" }
+    ],
+    "Shoes": [
+        { "id": "shoe-1", "name": "Running Shoes", "price": "$120", "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=400&h=500&fit=crop" },
+        { "id": "shoe-2", "name": "Casual Sneakers", "price": "$90", "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=500&fit=crop" },
+        { "id": "shoe-3", "name": "Formal Shoes", "price": "$200", "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=500&fit=crop" }
+    ],
+    "Heels": [
+        { "id": "heel-1", "name": "Stiletto Heels", "price": "$180", "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&h=500&fit=crop" },
+        { "id": "heel-2", "name": "Block Heels", "price": "$150", "image": "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=400&h=500&fit=crop" }
+    ],
+    "Shirt": [
+      { "id": "formal-shirt-1", "name": "Button Down Oxford Shirt", "price": "$70", "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=400&h=500&fit=crop" },
+      { "id": "formal-shirt-2", "name": "Formal White Dress Shirt", "price": "$75", "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=500&fit=crop" }
+    ]
+  }
+  

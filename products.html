@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Omnia Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="">
+    <div class="container">
+        <div class="header">
+            <div class="header-left">
+                <a href="index.html" class="title logo-link">Omnia Store</a>
+            </div>
+            <div  class="icon-cart">
+                <i class="fas fa-bell" style="font-size: 24px;"></i>
+                <span>0</span>
+            </div>
+        </div>
+        <div class="products-section">
+            <h2 class="products-category-title" id="productsCategoryTitle"></h2>
+            <div class="listProducts" id="listProducts"> 
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </div>
+        
+        <!-- Category Navigation Section -->
+        <div class="category-navigation">
+            <h2 class="category-section-title">Shop by Category</h2>
+            <div class="category-cards-wrapper">
+                <button class="category-nav-arrow category-nav-left" id="categoryNavLeftProducts">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="category-cards-container" id="categoryCardsContainer">
+                <a href="products.html?category=T-Shirt" class="category-card" data-category="T-Shirt">
+                    <div class="category-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop" alt="T-Shirt" />
+                    </div>
+                    <div class="category-label">T-Shirts</div>
+                </a>
+                <a href="products.html?category=Jackets" class="category-card" data-category="Jackets">
+                    <div class="category-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=300&h=400&fit=crop" alt="Jacket" />
+                    </div>
+                    <div class="category-label">Jackets</div>
+                </a>
+                <a href="products.html?category=Trousers" class="category-card" data-category="Trousers">
+                    <div class="category-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=300&h=400&fit=crop" alt="Trousers" />
+                    </div>
+                    <div class="category-label">Trousers</div>
+                </a>
+                <a href="products.html?category=Shirt" class="category-card" data-category="Shirt">
+                    <div class="category-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=400&h=500&fit=crop" alt="Shirt" />
+                    </div>
+                    <div class="category-label">Shirts</div>
+                </a>
+                <a href="products.html?category=Dress" class="category-card" data-category="Dress">
+                    <div class="category-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=300&h=400&fit=crop" alt="Dress" />
+                    </div>
+                    <div class="category-label">Dress</div>
+                </a>
+                <a href="products.html?category=Bags" class="category-card" data-category="Bags">
+                    <div class="category-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=300&h=400&fit=crop" alt="Bags" />
+                    </div>
+                    <div class="category-label">Bags</div>
+                </a>
+                <a href="products.html?category=Shoes" class="category-card" data-category="Shoes">
+                    <div class="category-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=300&h=400&fit=crop" alt="Shoes" />
+                    </div>
+                    <div class="category-label">Shoes</div>
+                </a>
+                <a href="products.html?category=Heels" class="category-card" data-category="Heels">
+                    <div class="category-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=300&h=400&fit=crop" alt="Heels" />
+                    </div>
+                    <div class="category-label">Heels</div>
+                </a>
+                </div>
+                <button class="category-nav-arrow category-nav-right" id="categoryNavRightProducts">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="cartTab">
+        <h1>Shopping Cart </h1>
+        <div class="listCart">
+            <!-- Cart items will be loaded dynamically by JavaScript -->
+        </div>
+        <div class="btn">
+            <button class="close">CLOSE</button>
+            <button class="checkOut">CHECK OUT</button>
+        </div>
+    </div>
+
+    <!-- Checkout Form Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-form-container">
+            <div class="checkout-header">
+                <h2>Checkout</h2>
+                <button class="close-checkout" id="closeCheckout">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form class="checkout-form" id="checkoutForm">
+                <div class="form-group">
+                    <label for="customerName">Name</label>
+                    <input type="text" id="customerName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="customerPhone">Phone Number</label>
+                    <input type="tel" id="customerPhone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="customerEmail">Email</label>
+                    <input type="email" id="customerEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="customerNotes">Comments</label>
+                    <textarea id="customerNotes" name="notes" rows="4"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="cancel-btn" id="cancelCheckout">Cancel</button>
+                    <button type="submit" class="submit-btn">Send Order</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Empty Cart Notification -->
+    <div class="empty-cart-notification" id="emptyCartNotification">
+        <div class="notification-content">
+            <i class="fas fa-shopping-cart"></i>
+            <p>Your cart is empty!</p>
+            <p class="notification-subtitle">Add some items to your cart before checkout.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Omnia Store</h3>
+                    <p>Your one-stop destination for the latest fashion trends. Quality clothing for every occasion.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html?category=Bags">Bags</a></li>
+                        <li><a href="products.html?category=Dress">Dress</a></li>
+                        <li><a href="products.html?category=Trousers">Trousers</a></li>
+                        <li><a href="products.html?category=T-Shirt">T-Shirts</a></li>
+                        <li><a href="products.html?category=Shirt">Shirts</a></li>
+                        <li><a href="products.html?category=Jackets">Jackets</a></li>
+                        <li><a href="products.html?category=Shoes">Shoes</a></li>
+                        <li><a href="products.html?category=Heels">Heels</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+    
+    <script src="./script.js"></script>
+    <script src="./products.js"></script>
+</body>
+</html>
+

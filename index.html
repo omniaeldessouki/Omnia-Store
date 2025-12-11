@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omnia Store Shopping</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="">
+    <div class="container">
+        <div class="header">
+            <div class="header-left">
+                <a href="index.html" class="title logo-link">Omnia Store</a>
+            </div>
+            <div  class="icon-cart">
+                <i class="fas fa-bell" style="font-size: 24px;"></i>
+                <span>0</span>
+            </div>
+        </div>
+        
+        <!-- Hero Banner -->
+        <div class="hero-banner">
+            <div class="banner-content">
+                <div class="banner-brand">
+                    <span class="brand-name">OMNIA STORE</span>
+                    <span class="collection-name">Original Collection</span>
+                </div>
+                
+                <div class="banner-left">
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&h=800&fit=crop" alt="Fashion Model" class="banner-model-img">
+                </div>
+                
+                <div class="banner-center">
+                    <div class="banner-text-overlay">
+                        <h1 class="banner-title-script">Everyday</h1>
+                        <h2 class="banner-title-bold">Every Wear</h2>
+                        <button class="banner-cta-btn">Shop Now</button>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&h=500&fit=crop" alt="Fashion Model" class="banner-center-img">
+                </div>
+                
+                <div class="banner-right">
+                    <img src="https://images.unsplash.com/photo-1594633313593-bab3825d0caf?w=600&h=800&fit=crop" alt="Fashion Model" class="banner-model-img">
+                </div>
+            </div>
+        </div>
+        
+        <!-- New Arrivals Section -->
+        <div class="new-arrivals-section">
+            <div class="section-header">
+                <h2 class="section-title">New Arrivals</h2>
+                <p class="section-subtitle">Discover our latest collection</p>
+            </div>
+            <div class="new-arrivals-container" id="newArrivalsContainer">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </div>
+        
+        <div class="categories-section">
+            <div class="section-header">
+                <h2 class="categories-section-title">Shop by Category</h2>
+                <p class="categories-section-subtitle">Explore our wide range of fashion categories</p>
+            </div>
+            <div class="services-masonry-grid">
+            <div class="service-card tall">
+              <div class="service-card-content">
+                <h3>Trousers</h3>
+                <p></p>
+                <a href="products.html?category=Trousers" class="explore-link" style="text-decoration: none; color: inherit; display: block;">
+                  <span>Explore more</span>
+                  <span class="arrow">→</span>
+                  <span class="explore-underline"></span>
+                </a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=800&h=1200&fit=crop" alt="Trousers " />
+            </div>
+            <div class="service-card">
+              <div class="service-card-content">
+                <h3>Shirts</h3>
+                <p></p>
+                <a href="products.html?category=Shirt" class="explore-link" style="text-decoration: none; color: inherit; display: block;">
+                  <span>Explore more</span>
+                  <span class="arrow">→</span>
+                  <span class="explore-underline"></span>
+                </a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=800&h=1000&fit=crop" alt="Shirt" />
+            </div>
+            <div class="service-card">
+              <div class="service-card-content">
+                <h3>Jackets</h3>
+                <p></p>
+                <a href="products.html?category=Jackets" class="explore-link" style="text-decoration: none; color: inherit; display: block;">
+                  <span>Explore more</span>
+                  <span class="arrow">→</span>
+                  <span class="explore-underline"></span>
+                </a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&h=1000&fit=crop" alt=" Jackets " />
+            </div>
+            <div class="service-card wide">
+              <div class="service-card-content">
+                <h3>Dress</h3>
+                <p></p>
+                <a href="products.html?category=Dress" class="explore-link" style="text-decoration: none; color: inherit; display: block;">
+                  <span>Explore more</span>
+                  <span class="arrow">→</span>
+                  <span class="explore-underline"></span>
+                </a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=1200&h=800&fit=crop" alt="Dress " />
+            </div>
+            <div class="service-card wide">
+              <div class="service-card-content">
+                <h3>Bags</h3>
+                <p></p>
+                <a href="products.html?category=Bags" class="explore-link" style="text-decoration: none; color: inherit; display: block;">
+                  <span>Explore more</span>
+                  <span class="arrow">→</span>
+                  <span class="explore-underline"></span>
+                </a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=1200&h=800&fit=crop" alt="Bags" />
+            </div>
+            <div class="service-card">
+              <div class="service-card-content">
+                <h3>Shoes</h3>
+                <p></p>
+                <a href="products.html?category=Shoes" class="explore-link" style="text-decoration: none; color: inherit; display: block;">
+                  <span>Explore more</span>
+                  <span class="arrow">→</span>
+                  <span class="explore-underline"></span>
+                </a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&h=1000&fit=crop" alt="Shoes" />
+            </div>
+            <div class="service-card">
+              <div class="service-card-content">
+                <h3>Heels</h3>
+                <p></p>
+                <a href="products.html?category=Heels" class="explore-link" style="text-decoration: none; color: inherit; display: block;">
+                  <span>Explore more</span>
+                  <span class="arrow">→</span>
+                  <span class="explore-underline"></span>
+                </a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&h=1000&fit=crop" alt="Heels" />
+            </div>
+            <div class="service-card wide">
+              <div class="service-card-content">
+                <h3>T-Shirts</h3>
+                <p></p>
+                <a href="products.html?category=T-Shirt" class="explore-link" style="text-decoration: none; color: inherit; display: block;">
+                  <span>Explore more</span>
+                  <span class="arrow">→</span>
+                  <span class="explore-underline"></span>
+                </a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=1200&h=800&fit=crop" alt="T-Shirt" />
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cartTab">
+        <h1>Shopping Cart </h1>
+        <div class="listCart">
+            <!-- Cart items will be loaded dynamically by JavaScript -->
+        </div>
+        <div class="btn">
+            <button class="close">CLOSE</button>
+            <button class="checkOut">CHECK OUT</button>
+        </div>
+    </div>
+
+    <!-- Checkout Form Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-form-container">
+            <div class="checkout-header">
+                <h2>Checkout</h2>
+                <button class="close-checkout" id="closeCheckout">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form class="checkout-form" id="checkoutForm">
+                <div class="form-group">
+                    <label for="customerName">Name</label>
+                    <input type="text" id="customerName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="customerPhone">Phone Number</label>
+                    <input type="tel" id="customerPhone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="customerEmail">Email</label>
+                    <input type="email" id="customerEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="customerNotes">Comments</label>
+                    <textarea id="customerNotes" name="notes" rows="4"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="cancel-btn" id="cancelCheckout">Cancel</button>
+                    <button type="submit" class="submit-btn">Send Order</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Empty Cart Notification -->
+    <div class="empty-cart-notification" id="emptyCartNotification">
+        <div class="notification-content">
+            <i class="fas fa-shopping-cart"></i>
+            <p>Your cart is empty!</p>
+            <p class="notification-subtitle">Add some items to your cart before checkout.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Omnia Store</h3>
+                    <p>Your one-stop destination for the latest fashion trends. Quality clothing for every occasion.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html?category=Bags">Bags</a></li>
+                        <li><a href="products.html?category=Dress">Dress</a></li>
+                        <li><a href="products.html?category=Trousers">Trousers</a></li>
+                        <li><a href="products.html?category=T-Shirt">T-Shirts</a></li>
+                        <li><a href="products.html?category=Shirt">Shirts</a></li>
+                        <li><a href="products.html?category=Jackets">Jackets</a></li>
+                        <li><a href="products.html?category=Shoes">Shoes</a></li>
+                        <li><a href="products.html?category=Heels">Heels</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
